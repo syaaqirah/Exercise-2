@@ -1,0 +1,76 @@
+[
+    {
+        "id": "f9ac2c8e2fdb24c1",
+        "type": "tab",
+        "label": "Exercise 2.2",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "6042a3f4403dd41f",
+        "type": "http in",
+        "z": "f9ac2c8e2fdb24c1",
+        "name": "Receive Telemetry",
+        "url": "/api/sensor",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "e4875403b911c8b4"
+            ]
+        ]
+    },
+    {
+        "id": "717ea644f96bd8bc",
+        "type": "http response",
+        "z": "f9ac2c8e2fdb24c1",
+        "name": "Response",
+        "statusCode": "200",
+        "headers": {},
+        "x": 620,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "594621fcb40f9e4a",
+        "type": "debug",
+        "z": "f9ac2c8e2fdb24c1",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "e4875403b911c8b4",
+        "type": "function",
+        "z": "f9ac2c8e2fdb24c1",
+        "name": "function 1",
+        "func": "msg.payload ={\n    temperature:25,\n    humidity:60\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 60,
+        "wires": [
+            [
+                "717ea644f96bd8bc"
+            ]
+        ]
+    }
+]

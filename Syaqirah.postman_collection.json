@@ -1,0 +1,39 @@
+{
+  "info": {
+    "_postman_id": "77c73b1c-4c7f-49f6-a12c-a45187aace0a",
+    "name": "Syaqirah",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30877303"
+  },
+  "item": [
+    {
+      "name": "http://localhost:1880/api/sensor",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"sensor_id\":\"ESP32_01\",\r\n    \"temperature\":24.5,\r\n    \"humidity\":60\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:1880/api/sensor",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "1880",
+          "path": [
+            "api",
+            "sensor"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

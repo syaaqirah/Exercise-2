@@ -1,0 +1,57 @@
+[
+    {
+        "id": "282d4044813d8e74",
+        "type": "tab",
+        "label": "Exercise 2.1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "ecfb906104db1d19",
+        "type": "http in",
+        "z": "282d4044813d8e74",
+        "name": "Receive Telemetry",
+        "url": "/api/sensor",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 190,
+        "y": 200,
+        "wires": [
+            [
+                "39bcde3b975a09e6",
+                "ba400c7612263db9"
+            ]
+        ]
+    },
+    {
+        "id": "ba400c7612263db9",
+        "type": "http response",
+        "z": "282d4044813d8e74",
+        "name": "Response",
+        "statusCode": "200",
+        "headers": {},
+        "x": 580,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "39bcde3b975a09e6",
+        "type": "debug",
+        "z": "282d4044813d8e74",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 380,
+        "y": 200,
+        "wires": []
+    }
+]
